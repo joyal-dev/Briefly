@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Briefly | Smart News Workspace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-mark">B</div>
+            <div>
+                <p class="brand-eyebrow">News Intelligence</p>
+                <h1>Briefly Workspace</h1>
+            </div>
+        </div>
+        <p class="topbar-note">Discover headlines and summarize faster.</p>
+    </header>
+
+    <main class="workspace">
+        <section class="panel">
+            <div class="panel-head">
+                <h2>Headlines Explorer</h2>
+                <p>Search by topic to pull the latest stories.</p>
+            </div>
+
+            <div class="controls">
+                <input type="text" id="searchInput" placeholder="Enter topic (e.g., AI, Sports)">
+                <button onclick="fetchNews()">Get Headlines</button>
+            </div>
+
+            <div id="newsContainer" class="news-feed"></div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-head">
+                <h2>Article Summarizer</h2>
+                <p>Paste article text and generate concise summaries.</p>
+            </div>
+
+            <label for="articleText" class="field-label">Article Text</label>
+            <textarea id="articleText" placeholder="Paste full article text here..."></textarea>
+
+            <div class="action-row">
+                <button class="ghost-btn" onclick="extractiveSummary()">Extractive Summary</button>
+                <button onclick="abstractiveSummary()">AI Summary</button>
+            </div>
+
+            <h3>Summary Output</h3>
+            <div id="summaryOutput" class="summary-output">Your summary will appear here.</div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Briefly Dashboard <span id="year"></span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
